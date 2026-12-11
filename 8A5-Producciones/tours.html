@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora el área de viajes de 8A5 Producciones y solicita una cotización personalizada.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="8A5 Tours | Solicitud de cotización">
+  <meta property="og:description" content="Cuéntanos qué viaje tienes en mente. Las solicitudes no confirman disponibilidad ni reserva.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://8a5producciones.netlify.app/tours.html">
+  <link rel="canonical" href="https://8a5producciones.netlify.app/tours.html">
+  <title>8A5 Tours | Solicitud de cotización</title>
+  <link rel="icon" href="assets/logo/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="comercial.css">
+  <script src="comercial.js" defer></script>
+</head>
+<body class="a5c-body">
+  <div class="a5c-page">
+    <header class="a5c-header">
+      <a class="a5c-brand" href="index.html" aria-label="8A5 Producciones, inicio">
+        <span class="a5c-brand-mark">8A5</span><span class="a5c-brand-name">PRODUCCIONES</span>
+      </a>
+      <nav class="a5c-nav" aria-label="Navegación de áreas comerciales">
+        <a href="index.html">Inicio</a>
+        <a href="academy.html">8A5 Academy</a>
+        <a href="#cotizacion">Cotizar un viaje</a>
+      </nav>
+    </header>
+
+    <main class="a5c-main">
+      <section class="a5c-hero" aria-labelledby="a5c-tours-title">
+        <div class="a5c-hero-copy">
+          <p class="a5c-eyebrow">8A5 / NUEVA ÁREA</p>
+          <h1 id="a5c-tours-title">8A5 <em>Tours.</em></h1>
+          <p class="a5c-lead">Cuéntanos qué experiencia de viaje estás buscando. Cada solicitud se revisará de forma personalizada.</p>
+          <p class="a5c-notice"><strong>Área en preparación.</strong> Todavía no hay destinos, fechas, proveedores ni precios confirmados. Enviar una solicitud no reserva ni confirma un viaje.</p>
+          <a class="a5c-primary-link" href="#cotizacion">Solicitar una cotización <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="a5c-hero-art" aria-hidden="true"><span>8A5</span><i></i><b></b></div>
+      </section>
+
+      <section class="a5c-section" aria-labelledby="a5c-catalog-title">
+        <div class="a5c-section-heading">
+          <p class="a5c-eyebrow">CATÁLOGO</p>
+          <h2 id="a5c-catalog-title">Opciones por <em>confirmar.</em></h2>
+        </div>
+        <div class="a5c-empty-state">
+          <span class="a5c-empty-index" aria-hidden="true">01</span>
+          <div>
+            <h3>Aún no hay viajes publicados</h3>
+            <p>No mostramos destinos ni experiencias hasta confirmar que están disponibles. Puedes indicar tu destino de interés en el formulario para recibir una respuesta manual.</p>
+          </div>
+          <span class="a5c-status-pill">Catálogo en preparación</span>
+        </div>
+      </section>
+
+      <section class="a5c-section a5c-quote-section" id="cotizacion" aria-labelledby="a5c-quote-title">
+        <div class="a5c-quote-intro">
+          <p class="a5c-eyebrow">SOLICITUD / VIAJES</p>
+          <h2 id="a5c-quote-title">Cuéntanos tu <em>idea.</em></h2>
+          <p>Este formulario solicita una cotización; no realiza reservas ni pagos. La confirmación de recepción dependerá de que Netlify acepte el envío.</p>
+          <p class="a5c-privacy-note">Comparte solo los datos necesarios para evaluar tu solicitud. No incluyas información médica, documentos de identidad ni datos bancarios.</p>
+          <a class="a5c-contact-link" href="mailto:8a5producciones4k@gmail.com?subject=Consulta%208A5%20Tours">¿Tienes dudas? Escríbenos <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <form class="a5c-form" id="a5c-tour-form" name="solicitud-tours" method="POST" action="/tours.html" data-netlify="true" data-netlify-honeypot="a5c-bot-field">
+          <input type="hidden" name="form-name" value="solicitud-tours">
+          <p class="a5c-honeypot" hidden><label>No rellenes este campo: <input name="a5c-bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="a5c-form-heading">
+            <span>01 — DETALLES DE LA SOLICITUD</span>
+            <p>Los campos con * son obligatorios.</p>
+          </div>
+
+          <div class="a5c-form-grid">
+            <div class="a5c-field">
+              <label for="a5c-tour-name">Nombre *</label>
+              <input id="a5c-tour-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="120">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-email">Correo electrónico *</label>
+              <input id="a5c-tour-email" name="email" type="email" autocomplete="email" required maxlength="254">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-phone">Teléfono con código de país *</label>
+              <input id="a5c-tour-phone" name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="16" pattern="\+?[0-9]{7,15}" placeholder="+15555550100">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-destination">Destino deseado *</label>
+              <input id="a5c-tour-destination" name="destination" type="text" required minlength="2" maxlength="160" placeholder="Indica el destino que tienes en mente">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-departure">Fecha preferida de salida *</label>
+              <input id="a5c-tour-departure" name="departure-date" type="date" required>
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-return">Fecha de regreso <span>(si corresponde)</span></label>
+              <input id="a5c-tour-return" name="return-date" type="date">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-adults">Adultos *</label>
+              <input id="a5c-tour-adults" name="adults" type="number" min="1" max="50" step="1" required inputmode="numeric">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-minors">Menores</label>
+              <input id="a5c-tour-minors" name="minors" type="number" min="0" max="50" step="1" inputmode="numeric">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-rooms">Habitaciones <span>(si corresponde)</span></label>
+              <input id="a5c-tour-rooms" name="rooms" type="number" min="1" max="25" step="1" inputmode="numeric">
+            </div>
+            <div class="a5c-field">
+              <label for="a5c-tour-type">Tipo de viaje *</label>
+              <select id="a5c-tour-type" name="trip-type" required>
+                <option value="">Selecciona una opción</option>
+                <option value="Excursión">Excursión</option>
+                <option value="Familiar">Familiar</option>
+                <option value="Privado">Privado</option>
+                <option value="Grupal">Grupal</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            <div class="a5c-field a5c-field-wide">
+              <label for="a5c-tour-budget">Presupuesto orientativo <span>(opcional; incluye moneda)</span></label>
+              <input id="a5c-tour-budget" name="budget" type="text" maxlength="100" placeholder="Ej.: 1,000 USD por persona">
+            </div>
+            <div class="a5c-field a5c-field-wide">
+              <label for="a5c-tour-extras">Servicios o preferencias adicionales <span>(opcional)</span></label>
+              <textarea id="a5c-tour-extras" name="additional-services" rows="3" maxlength="1000" placeholder="Describe qué servicios te gustaría consultar; no confirma que estén disponibles."></textarea>
+            </div>
+            <div class="a5c-field a5c-field-wide">
+              <label for="a5c-tour-comments">Comentarios o solicitudes especiales <span>(opcional)</span></label>
+              <textarea id="a5c-tour-comments" name="comments" rows="4" maxlength="2000"></textarea>
+            </div>
+          </div>
+
+          <section class="a5c-review" id="a5c-tour-review" aria-labelledby="a5c-review-title" hidden>
+            <h3 id="a5c-review-title">Revisa tu solicitud</h3>
+            <dl id="a5c-tour-summary"></dl>
+            <p>No es una reserva. Los detalles y cualquier precio deberán confirmarse manualmente.</p>
+          </section>
+          <p class="a5c-form-status" id="a5c-tour-status" role="status" aria-live="polite"></p>
+          <button class="a5c-submit" id="a5c-tour-submit" type="submit">Revisar solicitud <span aria-hidden="true">↗</span></button>
+          <p class="a5c-form-footnote">La recepción real requiere que Netlify Forms esté habilitado para este sitio y que se publique esta página.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="a5c-footer">
+      <a class="a5c-brand" href="index.html"><span class="a5c-brand-mark">8A5</span><span class="a5c-brand-name">PRODUCCIONES</span></a>
+      <div><a href="academy.html">8A5 Academy</a><a href="mailto:8a5producciones4k@gmail.com">Contacto</a><a href="index.html">Volver a 8A5 Producciones</a></div>
+    </footer>
+  </div>
+</body>
+</html>

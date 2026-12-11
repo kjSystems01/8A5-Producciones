@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Propuesta independiente de portafolio audiovisual para 8A5 Producciones.">
+  <meta name="theme-color" content="#10100f">
+  <title>Portafolio ampliado - Propuesta 8A5</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="a5pp-header">
+    <a class="a5pp-brand" href="../index.html" aria-label="Volver a la web actual">
+      <span>8A5</span>
+      <strong>PRODUCCIONES</strong>
+    </a>
+    <p>Propuesta independiente / Portafolio</p>
+  </header>
+
+  <main>
+    <section class="a5pp-hero" aria-labelledby="a5pp-title">
+      <div class="a5pp-hero-copy">
+        <p class="a5pp-kicker">PORTAFOLIO / 2026</p>
+        <h1 id="a5pp-title">Trabajo que<br><em>habla.</em></h1>
+      </div>
+      <p class="a5pp-hero-intro">Una presentación más amplia de los proyectos visuales existentes. Esta vista no reemplaza ni modifica la web publicada.</p>
+    </section>
+
+    <section class="a5pp-work" aria-labelledby="a5pp-work-title">
+      <div class="a5pp-toolbar">
+        <h2 id="a5pp-work-title">Proyectos</h2>
+        <div class="a5pp-filters" role="group" aria-label="Filtrar proyectos">
+          <button type="button" class="a5pp-filter is-active" data-filter="Todos" aria-pressed="true">Todos</button>
+          <button type="button" class="a5pp-filter" data-filter="Gastronomía" aria-pressed="false">Gastronomía</button>
+          <button type="button" class="a5pp-filter" data-filter="Interiores" aria-pressed="false">Interiores</button>
+          <button type="button" class="a5pp-filter" data-filter="Comercial" aria-pressed="false">Comercial</button>
+        </div>
+      </div>
+
+      <div class="a5pp-grid" id="a5pp-grid">
+        <button class="a5pp-project a5pp-project-wide" type="button" data-project="0">
+          <figure>
+            <picture><source srcset="../assets/images/proyecto-01.webp" type="image/webp"><img src="../assets/images/proyecto-01.jpg" alt="Presentación gastronómica con iluminación teatral" loading="eager"></picture>
+            <figcaption><span>01</span><span><small>Gastronomía</small><strong>El sabor de la imagen</strong></span><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+        </button>
+
+        <button class="a5pp-project" type="button" data-project="1">
+          <figure>
+            <picture><source srcset="../assets/images/proyecto-02.webp" type="image/webp"><img src="../assets/images/proyecto-02.jpg" alt="Interior moderno fotografiado desde una escalera" loading="lazy"></picture>
+            <figcaption><span>02</span><span><small>Interiores</small><strong>Espacios que cuentan</strong></span><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+        </button>
+
+        <button class="a5pp-project" type="button" data-project="2">
+          <figure>
+            <picture><source srcset="../assets/images/proyecto-03.webp" type="image/webp"><img src="../assets/images/proyecto-03.jpg" alt="Plato presentado con composición cinematográfica" loading="lazy"></picture>
+            <figcaption><span>03</span><span><small>Gastronomía</small><strong>Historias para compartir</strong></span><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+        </button>
+
+        <button class="a5pp-project a5pp-project-wide" type="button" data-project="3">
+          <figure>
+            <picture><source srcset="../assets/images/proyecto-04.webp" type="image/webp"><img src="../assets/images/proyecto-04.jpg" alt="Vehículo negro fotografiado en exteriores" loading="lazy"></picture>
+            <figcaption><span>04</span><span><small>Comercial</small><strong>Presencia en movimiento</strong></span><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="a5pp-footer">
+    <p>8A5 Producciones</p>
+    <a href="mailto:8a5producciones4k@gmail.com">Iniciar conversación ↗</a>
+  </footer>
+
+  <dialog class="a5pp-viewer" id="a5pp-viewer" aria-labelledby="a5pp-viewer-title">
+    <button class="a5pp-close" type="button" aria-label="Cerrar visor">Cerrar <span aria-hidden="true">×</span></button>
+    <div class="a5pp-viewer-media"><img id="a5pp-viewer-image" src="../assets/images/proyecto-01.jpg" alt=""></div>
+    <div class="a5pp-viewer-copy">
+      <p id="a5pp-viewer-category">Gastronomía</p>
+      <h2 id="a5pp-viewer-title">El sabor de la imagen</h2>
+      <p id="a5pp-viewer-description"></p>
+      <div class="a5pp-viewer-nav">
+        <button type="button" id="a5pp-prev" aria-label="Proyecto anterior">←</button>
+        <span id="a5pp-position">01 / 04</span>
+        <button type="button" id="a5pp-next" aria-label="Proyecto siguiente">→</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

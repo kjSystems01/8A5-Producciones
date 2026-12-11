@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "8A5 Producciones",
+  "short_name": "8A5",
+  "description": "Producción audiovisual, fotografía, edición y contenido digital.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/assets/logo/logo.jpg",
+      "sizes": "640x640",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
